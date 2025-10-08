@@ -1,4 +1,8 @@
 Welcome to the Game-Engine wiki!
+If you want to contact me idea's or helping with project
+Discord: bitenode *BEST METHOD*
+Email: ashes@bitenode.com
+Or put in a issue on specific idea's / thoughts what i should add next! 
 
 WSAD Scene View controls:
 E = Up
