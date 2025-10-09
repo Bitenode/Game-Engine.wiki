@@ -3,6 +3,7 @@ If you want to contact me idea's or helping with project
 Discord: bitenode *BEST METHOD*
 Email: ashes@bitenode.com
 Or put in a issue on specific idea's / thoughts what i should add next! 
+Will fix model issue it's very laggy ATM 
 
 WSAD Scene View controls:
 E = Up
