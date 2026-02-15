@@ -296,14 +296,17 @@ Menus are represented as a tree structure using `MenuNode`:
 4. Extension menus are appended to the main menu bar
 5. Menus are rebuilt on project open/close and recompilation
 
+### UIX Framework Integration
+Extensions can use the **UIX framework** to create custom tool windows with a declarative widget API (21 built-in widget types, standalone windows, and custom chrome). See the [UIX Framework](11_UIX_Framework.md) document for full details on building rich UI with `VNode` trees, `UIXRenderer`, and `WindowKit`.
+
 ### Code Examples
 The engine ships with example extensions in `Standard Assets/Code Examples/`:
 
 | File | Description |
 |------|-------------|
-| `BigMenuExtension - No Middleware.cs` | Menu with many items (demonstrates basic menu building) |
-| `FullFeatureDemoExtension.cs` | Full demo of menus, sub-menus, separators, and commands |
-| `ListAndPropsDemo.cs` | List and property editing demonstration |
+| `BigMenuExtension - No Middleware.cs` | Menu with many items (demonstrates basic menu building without UIX) |
+| `FullFeatureDemoExtension.cs` | Full demo of menus, sub-menus, separators, commands, and UIX widgets |
+| `ListAndPropsDemo.cs` | List and property editing using UIX `VMount` for custom Avalonia controls |
 
 ---
 
