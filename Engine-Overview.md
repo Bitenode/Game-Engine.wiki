@@ -24,6 +24,11 @@ A full-featured 3D game engine and editor built with **C# (.NET 9.0)**, **Avalon
 - **Unsafe Blocks**: Enabled (required for OpenGL interop and pointer manipulation)
 - **Language Version**: Latest C# features
 - **Nullable**: Enabled project-wide
+- **Implicit Usings**: Enabled
+- **Target**: .NET 9.0, `WinExe` output type
+- **Conditional Defines**: `DEBUG` + `TRACE` (Debug), `TRACE` (Release), `PLAYER` (Engine.Player only)
+
+The solution contains two projects: **Game_Engine** (the editor) and **Engine.Player** (standalone game player with multi-platform publish support). See the [Build Settings](12_Build_Settings.md) document for full details on project configuration, dependencies, publishing, and ANGLE/OpenGL setup.
 
 ---
 
@@ -91,7 +96,10 @@ Game-Engine/
 │   │   ├── CollisionWorld.cs    # Runtime collision manager
 │   │   ├── Physics.cs           # Static convenience wrapper (Unity-style)
 │   │   └── PhysicsCache.cs      # Per-frame physics query caching
-│   ├── UIX/                     # UI extension rendering
+│   ├── UIX/                     # Declarative UI framework (21 widget types)
+│   │   ├── UIX.cs               # VNode definitions + static builder API
+│   │   ├── UIXRenderer.cs       # VNode → Avalonia control renderer
+│   │   └── WindowKit.cs         # Standalone window creation + chrome
 │   ├── Behavior.cs              # Base component class
 │   ├── GameObject.cs            # Scene entity
 │   ├── SceneService.cs          # Scene graph management
