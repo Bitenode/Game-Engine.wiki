@@ -5,19 +5,3 @@ Email: ashes@bitenode.com
 Or put in a issue on specific idea's / thoughts what i should add next! 
 
 
-WSAD Scene View controls:
-E = Up
-Q = Down
-Shift = fly boost
-Control = Slow Fly
-
-Camera Controls component:
-
-C shows camera if multiple camera's select camera in Hierarchy
-
-Pointer controls:
-if the hand tool is selected 
-click left or right on mouse to Orbit
-Middle button to Pan
-
-
